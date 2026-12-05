@@ -141,7 +141,6 @@
         .photo-thumbnails {
             display: flex; gap: 15px; margin-top: 15px; flex-wrap: wrap;
         }
-        /* Aligner les photos selon le côté de la timeline */
         .time-left .photo-thumbnails { justify-content: flex-end; }
         .time-right .photo-thumbnails { justify-content: flex-start; }
         .stack-card .photo-thumbnails { justify-content: flex-start; }
@@ -219,7 +218,7 @@
             <h2 class="reveal slide-up" style="color: var(--accent); font-size: clamp(1.2rem, 3vw, 2rem); font-weight: 400; transition-delay: 0.2s;">Ingénieur Data Science & Physico-Chimie</h2>
             <p class="reveal slide-up" style="color: var(--text-muted); max-width: 600px; text-align: center; margin-top: 30px; font-size: 1.1rem; line-height: 1.6; transition-delay: 0.4s;">
                 "Enthousiasme, détermination et persévérance."<br>
-                Objectif : Utiliser mes compétences en data science et chimie pour développer des solutions innovantes à l'intersection de ces domaines. </strong>
+                Objectif : Utiliser mes compétences en data science et chimie pour développer des solutions innovantes à l'intersection de ces domaines.
             </p>
 
             <div class="scroll-indicator reveal slide-up" style="transition-delay: 0.7s;" onclick="window.scrollBy({top: window.innerHeight * 0.8, behavior: 'smooth'})">
@@ -234,9 +233,9 @@
         <h2 class="section-title reveal slide-up">Formation</h2>
         <div class="grid">
             <div class="glass-card reveal formation-left">
-                <div class="date">Sept 2023 - Aout 2026 </div>
+                <div class="date">Sept 2023 - Août 2026</div>
                 <div class="title" style="font-size: 1.8rem;">ECPM, Strasbourg</div>
-                <div class="subtitle" style="color: var(--loreal-accent); font-weight: 600;">Ingénieur Physico-Chimiste - Majeur IA</div>
+                <div class="subtitle" style="color: var(--loreal-accent); font-weight: 600;">Ingénieur Physico-Chimiste - Majeure IA</div>
                 <p class="desc" style="margin-bottom: 20px;">Formation pluridisciplinaire d'excellence à l'intersection de la physico-chimie des matériaux et du numérique. Étude approfondie des modèles statistiques et des outils analytiques modernes.</p>
                 <div class="tags">
                     <span class="tag">Machine Learning</span><span class="tag">Chimie</span><span class="tag">Matériaux</span>
@@ -263,12 +262,12 @@
             
             <div class="time-item time-left">
                 <div class="glass-card reveal flip-left" style="border-color: var(--loreal-accent);">
-                    <div class="date loreal-date">Septembre 2025 - Aujourd'hui</div>
-                    <div class="title">L'Oréal R&I, Chevilly Larue</div>
-                    <div class="subtitle">Data Scientist (Apprentissage puis CDD)</div>
-                    <p class="desc">Mission consistant à capitaliser sur les données physico-chimiques afin de décrypter et comprendre en profondeur les mécanismes microbiologiques. Mise en place de modèles statistiques et de tableaux de bord interactifs.</p>
+                    <div class="date loreal-date">Septembre 2025 - Juillet 2027</div>
+                    <div class="title">L'Oréal R&I, Chevilly-Larue</div>
+                    <div class="subtitle">Data Scientist (CDD puis Apprentissage)</div>
+                    <p class="desc">Amélioration de la précision d'un modèle ML de 70 % à 90 % par l'intégration de descripteurs physico-chimiques métiers, suivie de son industrialisation. Capitalisation sur les données physico-chimiques pour décrypter les mécanismes microbiologiques et accompagner les équipes métiers.</p>
                     <div class="tags">
-                        <span class="tag">Machine Learning</span><span class="tag">Statistiques</span><span class="tag">Python</span><span class="tag">SQL</span>
+                        <span class="tag">Machine Learning</span><span class="tag">Statistiques</span><span class="tag">Streamlit</span><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">Python</span>
                     </div>
                 </div>
             </div>
@@ -391,7 +390,7 @@
                     <div class="stack-icon">🤝⚽</div>
                     <div class="stack-card-title">Bénévolat & Leadership</div>
                     <ul class="stack-list">
-                        <li><strong>Vice Président - Association Sportive ECPM</strong> (2024-2025)<br><span style="font-size: 1rem; color: #aaa;">Coach des équipes masculines et féminines de football. Responsable de l'organisation des événements et des tournois sportifs.</span>
+                        <li><strong>Vice-Président - Association Sportive ECPM</strong> (2024-2025)<br><span style="font-size: 1rem; color: #aaa;">Coach des équipes masculines et féminines de football. Responsable de l'organisation des événements et des tournois sportifs.</span>
                             <p style="font-size: 0.85rem; color: var(--loreal-accent); margin: 10px 0 5px 0;">Cliquez sur les photos pour les ouvrir :</p>
                             <div class="photo-thumbnails">
                                 <a href="bfadf185-2c24-410e-8b37-783e54ae36c7.JPG" target="_blank" class="photo-link">
@@ -460,7 +459,7 @@
 
     <script>
         /* =========================================
-           1. BOUTONS MAGNÉTIQUES
+1. BOUTONS MAGNÉTIQUES
            ========================================= */
         const magneticBtns = document.querySelectorAll('.magnetic-btn');
         
@@ -481,7 +480,7 @@
         });
 
         /* =========================================
-           2. MOTEUR D'ANIMATION APPARITION (REVEAL)
+2. MOTEUR D'ANIMATION APPARITION (REVEAL)
            ========================================= */
         const observerOptions = { root: null, rootMargin: '0px 0px -15% 0px', threshold: 0.1 };
         const observer = new IntersectionObserver((entries) => {
@@ -498,7 +497,7 @@
         setTimeout(() => document.querySelectorAll('#hero .reveal').forEach(el => el.classList.add('active')), 100);
 
         /* =========================================
-           3. BOUCLE DE SCROLLYTELLING (BIOPLASTIA & APTITUDES)
+3. BOUCLE DE SCROLLYTELLING (BIOPLASTIA & APTITUDES)
            ========================================= */
         const progressBar = document.getElementById('progress-bar');
         
